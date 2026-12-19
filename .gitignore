@@ -1,12 +1,32 @@
+
+# Environment Variables
+.env
+.env.*
+!.env.example
+
+# Private Keys and Credentials
+*.pem
+*.key
+
+# Dependencies
 node_modules/
+
+# Build Files
 dist/
 build/
-.env
-.env.local
-server/.env
-client/.env
+client/dist/
+server/dist/
+
+# Logs
+*.log
+
+# Test Coverage
+coverage/
+
+# Uploads
 server/uploads/*
 !server/uploads/.gitkeep
-coverage/
-*.log
+
+# OS Files
 .DS_Store
+Thumbs.db
